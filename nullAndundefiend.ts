@@ -7,3 +7,5 @@ var undefinedVar: undefined|string = undefined;
 nulvar = 10; // Now nulvar can hold a number value
 
 undefinedVar = "Hello"; // Now undefinedVar can hold a string value
+
+var num2:number=20; 
