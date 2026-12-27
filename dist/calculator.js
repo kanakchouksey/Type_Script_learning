@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const module_1 = require("./module");
+const module_2 = require("./module");
+const module_3 = require("./module");
+const module_4 = require("./module");
+const module_5 = require("./module");
+console.log((0, module_1.add)(20, 10));
+console.log((0, module_2.multiply)(20, 10));
+console.log((0, module_4.substract)(20, 10));
+console.log((0, module_3.divide)(20, 10));
+console.log(module_5.PI);
